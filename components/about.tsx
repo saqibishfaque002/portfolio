@@ -128,7 +128,7 @@ export function About() {
           <div className="text-lg text-muted-foreground max-w-3xl mx-auto text-balance leading-relaxed space-y-4">
             <p>
               Senior Software Engineer with 4+ years of experience designing and scaling production-grade PHP & Laravel
-              systems for restaurants, retail and banking — from multi-branch POS platforms serving hundreds of daily
+              systems for restaurants, retail and banking, from multi-branch POS platforms serving hundreds of daily
               orders to secure portals used by HBL customers nationwide.
             </p>
             <p>

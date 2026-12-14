@@ -106,7 +106,7 @@ export function Contact() {
           </Badge>
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-balance">Let&apos;s Work Together</h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto text-balance leading-relaxed">
-            Open to Senior Backend, Full Stack or Laravel Engineer roles — remote or Karachi-based. Have a role or
+            Open to Senior Backend, Full Stack or Laravel Engineer roles, remote or Karachi-based. Have a role or
             project in mind? Let&apos;s talk.
           </p>
         </div>
@@ -269,7 +269,7 @@ export function Contact() {
                 <div className="w-3 h-3 rounded-full bg-green-500 animate-pulse" />
                 <div>
                   <p className="font-semibold">Available for Opportunities</p>
-                  <p className="text-sm text-muted-foreground">Senior Backend, Full Stack or Laravel Engineer roles — remote or Karachi-based</p>
+                  <p className="text-sm text-muted-foreground">Senior Backend, Full Stack or Laravel Engineer roles, remote or Karachi-based</p>
                 </div>
               </div>
             </Card>
