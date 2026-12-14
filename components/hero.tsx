@@ -5,6 +5,13 @@ import { Badge } from "@/components/ui/badge"
 import { ArrowRight, Download, Linkedin, Mail, MapPin, Phone } from "lucide-react"
 import { useEffect, useState } from "react"
 
+const keyAchievements = [
+  "Promoted to Senior Software Engineer at Indolj for owning critical modules across a multi-branch restaurant POS SaaS",
+  "Improved application response times by 40% through MySQL query optimisation, indexing and schema improvements",
+  "Architected an offline-first POS with real-time cloud sync, keeping businesses operational even without internet",
+  "Led card payment terminal integration with end-to-end transaction logging and failure analysis to improve payment reliability",
+]
+
 export function Hero() {
   const [isVisible, setIsVisible] = useState(false)
 
@@ -44,20 +51,19 @@ export function Hero() {
               <div className="space-y-4">
                 <Badge variant="secondary" className="px-4 py-2 text-sm font-medium">
                   <MapPin className="w-3 h-3 mr-2 inline" />
-                  Karachi, Pakistan
+                  Karachi, Pakistan · Open to remote
                 </Badge>
 
                 <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-balance leading-[1.1] tracking-tight">
                   SAQIB ISHFAQUE
+                  <span className="block mt-4 text-2xl md:text-3xl text-muted-foreground font-medium text-pretty tracking-normal leading-snug">
+                    Senior Software Engineer
+                  </span>
                 </h1>
 
-                <p className="text-2xl md:text-3xl text-muted-foreground font-medium text-pretty">
-                  Full Stack Developer
-                </p>
-
                 <p className="text-lg text-muted-foreground leading-relaxed text-pretty max-w-xl">
-                  Specializing in <span className="text-foreground font-semibold">PHP & Laravel</span> with expertise in
-                  building enterprise POS systems, Microsoft Dynamics integrations, and scalable web applications.
+                  <span className="text-foreground font-semibold">PHP & Laravel</span> · POS Systems · API Security ·
+                  SaaS Platforms · MySQL · Payment Gateway Integrations
                 </p>
               </div>
 
@@ -117,26 +123,20 @@ export function Hero() {
                   <div className="text-sm text-muted-foreground">Technologies</div>
                 </div>
                 <div className="bg-card border border-border rounded-lg p-6 hover:shadow-lg transition-shadow">
-                  <div className="text-4xl font-bold text-primary mb-2">100%</div>
-                  <div className="text-sm text-muted-foreground">Client Satisfaction</div>
+                  <div className="text-4xl font-bold text-primary mb-2">40%</div>
+                  <div className="text-sm text-muted-foreground">Faster Response Times</div>
                 </div>
               </div>
 
               <div className="bg-card border border-border rounded-lg p-6 space-y-3">
-                <h3 className="font-semibold text-lg">Key Highlights</h3>
+                <h2 className="font-semibold text-lg">Key Achievements</h2>
                 <ul className="space-y-2 text-sm text-muted-foreground">
-                  <li className="flex items-start gap-2">
-                    <span className="text-primary mt-1">▸</span>
-                    <span>Appreciation Letter from SYMITS for outstanding contributions</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-primary mt-1">▸</span>
-                    <span>Expert in Offline POS Systems & Real-time Firebase Integration</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-primary mt-1">▸</span>
-                    <span>Microsoft Dynamics & Enterprise Ledger System Specialist</span>
-                  </li>
+                  {keyAchievements.map((item) => (
+                    <li key={item} className="flex items-start gap-2">
+                      <span className="text-primary mt-1">▸</span>
+                      <span>{item}</span>
+                    </li>
+                  ))}
                 </ul>
               </div>
             </div>

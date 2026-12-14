@@ -88,13 +88,13 @@ export function Contact() {
     {
       icon: MapPin,
       label: "Location",
-      value: "Liaquatabad Block No.3, Karachi, Pakistan",
-      href: "https://maps.google.com/?q=Liaquatabad+Karachi+Pakistan",
+      value: "Karachi, Pakistan (open to remote)",
+      href: "https://maps.google.com/?q=Karachi+Pakistan",
     },
   ]
 
   return (
-    <section id="contact" ref={sectionRef} className="py-24 px-4 bg-background">
+    <section id="contact" ref={sectionRef} className="py-24 px-4 bg-muted/50 overflow-x-hidden">
       <div className="container mx-auto max-w-6xl">
         <div
           className={`text-center mb-16 transition-all duration-700 ${
@@ -106,8 +106,8 @@ export function Contact() {
           </Badge>
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-balance">Let&apos;s Work Together</h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto text-balance leading-relaxed">
-            I&apos;m currently available for freelance work and full-time opportunities. If you have a project in mind
-            or want to discuss potential collaboration, feel free to reach out!
+            Open to Senior Backend, Full Stack or Laravel Engineer roles — remote or Karachi-based. Have a role or
+            project in mind? Let&apos;s talk.
           </p>
         </div>
 
@@ -242,7 +242,7 @@ export function Contact() {
 
             <Card className="p-8 bg-primary text-primary-foreground">
               <h3 className="text-xl font-bold mb-4">Connect on Social Media</h3>
-              <p className="mb-6 opacity-90">Follow me on social platforms for updates and professional networking</p>
+              <p className="mb-6 opacity-90">Connect for senior engineering roles, collaborations and professional networking</p>
               <div className="flex gap-3">
                 <Button size="lg" variant="secondary" asChild className="flex-1">
                   <a
@@ -269,21 +269,10 @@ export function Contact() {
                 <div className="w-3 h-3 rounded-full bg-green-500 animate-pulse" />
                 <div>
                   <p className="font-semibold">Available for Opportunities</p>
-                  <p className="text-sm text-muted-foreground">Open to full-time and freelance projects</p>
+                  <p className="text-sm text-muted-foreground">Senior Backend, Full Stack or Laravel Engineer roles — remote or Karachi-based</p>
                 </div>
               </div>
             </Card>
-          </div>
-        </div>
-
-        <div className="mt-20 pt-8 border-t border-border">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-muted-foreground">
-            <p>&copy; {new Date().getFullYear()} Saqib Ishfaque. All rights reserved.</p>
-            <p className="flex items-center gap-2">
-              <span>Built with</span>
-              <span className="text-red-500">♥</span>
-              <span>using Next.js & TypeScript</span>
-            </p>
           </div>
         </div>
       </div>

@@ -3,7 +3,7 @@
 import { Card } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { useEffect, useRef, useState } from "react"
-import { Briefcase, GraduationCap, Award, TrendingUp } from "lucide-react"
+import { Briefcase, GraduationCap, Award, TrendingUp, ExternalLink } from "lucide-react"
 
 export function About() {
   const [isVisible, setIsVisible] = useState(false)
@@ -29,24 +29,37 @@ export function About() {
   const experience = [
     {
       icon: Briefcase,
-      title: "Software Developer",
-      company: "SYMITS",
-      period: "Feb 2024 - Present",
+      title: "Senior Software Engineer",
+      company: "Indolj (a SYMITS company)",
+      period: "Dec 2026 - Present",
       description:
-        "Leading the development of enterprise-grade POS systems with advanced integrations including Microsoft Dynamics, QuickBooks, and multi-vendor loyalty programs. Currently architecting Kitchen Display Systems (KDS) and sophisticated queue management solutions for fine dining establishments.",
+        "Own critical modules of a multi-branch restaurant POS SaaS end to end, from system design and API architecture to deployment and production support. Coordinate daily development work across the team.",
       achievements: [
-        "Currently developing Kitchen Display System (KDS) to streamline kitchen operations and order fulfillment",
-        "Designed and deployed Queue/Table Management System optimized for fine dining restaurant workflows",
-        "Engineered offline-capable POS system with seamless data synchronization for uninterrupted operations",
-        "Integrated Microsoft Dynamics for automated day-end ledger report posting with credit and debit management",
-        "Implemented Firebase real-time architecture for instant order tracking and operational efficiency",
-        "Developed JWT-based API authentication system enabling multiple third-party vendors to securely transmit orders with automatic vendor identification",
-        "Integrated QuickBooks for real-time customer invoicing and comprehensive merchant financial management",
-        "Architected third-party ordering and loyalty system integration, connecting external platforms to core POS infrastructure",
-        "Built item-specific loyalty reward system supporting complex promotional rules (e.g., buy 5 coffees, receive 1 free)",
-        "Created Split Bill functionality allowing customers to divide payments across multiple accounts efficiently",
-        "Developed Pre-Ordering System with real-time notifications for users and cashiers",
-        "Built comprehensive Finance Ledger System managing purchases, stock adjustments, order processing, and refunds",
+        "Integrated card payment terminals with the POS via REST APIs, with error handling, transaction logging and failure analysis to improve payment reliability",
+        "Delivered real-time modules: Kitchen Display System (KDS), digital menu ordering, online order management and table management",
+        "Designed sales and inventory reporting: sales analysis, branch comparison, category matrix, item tracking and counter closing",
+        "Engineered complex MySQL queries to reconcile sales against finished-goods inventory across branches, protecting data integrity",
+        "Resolved race conditions in order punching and delivered platform security updates",
+        "Coordinate daily development tasks for the team and own production support",
+      ],
+    },
+    {
+      icon: Briefcase,
+      title: "Software Engineer",
+      company: "Indolj (a SYMITS company)",
+      period: "Feb 2024 - Dec 2026",
+      description:
+        "Delivered core modules of a multi-branch restaurant POS SaaS, integrating Microsoft Dynamics, QuickBooks and third-party ordering and loyalty platforms.",
+      achievements: [
+        "Architected an offline-first POS with real-time cloud sync, keeping businesses operational without internet",
+        "Automated day-end ledger posting to Microsoft Dynamics, including credit and debit management",
+        "Integrated Firebase real-time architecture for instant order tracking",
+        "Secured multivendor order intake with JWT-based API authentication and automatic vendor identification",
+        "Integrated QuickBooks for real-time customer invoicing and merchant financial management",
+        "Designed and delivered a Queue/Table Management System for fine dining workflows",
+        "Designed an item-specific loyalty engine supporting promotional rules (e.g., buy 5 coffees, get 1 free)",
+        "Delivered Split Bill and Pre-Ordering systems with real-time notifications for customers and cashiers",
+        "Designed a Finance Ledger System covering purchases, stock adjustments, order processing and refunds",
       ],
     },
     {
@@ -55,14 +68,14 @@ export function About() {
       company: "Orio Technologies Pvt. Ltd.",
       period: "Jun 2021 - Feb 2024",
       description:
-        "Led the architecture and development of enterprise web applications with a focus on real-time communication systems, middleware solutions, and banking sector integrations. Specialized in Laravel-based solutions with complex third-party API integrations.",
+        "Led architecture and development of Laravel applications, including real-time communication, middleware and banking-sector integrations.",
       achievements: [
-        "Developed real-time admin-to-manager communication chatbot using PHP, jQuery, and MySQL with instant messaging capabilities",
-        "Architected Laravel-based middleware bridge system that retrieves data from external servers, enables user verification workflows, and posts validated data to destination servers via REST APIs",
-        "Built secure policy management portal for HBL (Habib Bank Limited) enabling customers to view, approve, or cancel insurance policies through an intuitive web interface",
-        "Designed and implemented RESTful APIs for seamless third-party system integrations and data exchange",
-        "Optimized MySQL database queries and implemented strategic indexing, improving application performance by 40%",
-        "Established code review processes and mentored junior developers in Laravel best practices",
+        "Improved application response times by 40% through MySQL query optimisation, indexing and schema improvements",
+        "Architected a Laravel middleware that pulls data from external servers, runs user verification and posts validated data to destination systems via REST APIs",
+        "Delivered a secure insurance policy portal for HBL (Habib Bank Limited) customers to view, approve or cancel policies",
+        "Designed REST APIs for third-party system integrations and data exchange",
+        "Delivered a real-time admin-to-manager messaging system using PHP, jQuery and MySQL",
+        "Established code review processes and mentored junior developers on Laravel best practices",
       ],
     },
     {
@@ -70,13 +83,10 @@ export function About() {
       title: "Web Developer Intern",
       company: "Orio Technologies Pvt. Ltd.",
       period: "Jan 2021 - May 2021",
-      description:
-        "Completed an intensive 5-month internship program focused on mastering full-stack web development using PHP and Laravel framework. Gained practical experience contributing to production applications while learning industry-standard development practices.",
+      description: "Five-month internship delivering production features in PHP and Laravel.",
       achievements: [
-        "Mastered Laravel MVC architecture, routing, middleware, and Eloquent ORM fundamentals",
-        "Contributed to client-facing projects, implementing features under senior developer supervision",
-        "Developed expertise in MySQL database design, query optimization, and relational data modeling",
-        "Actively participated in code reviews, learning best practices for clean, maintainable code",
+        "Delivered features for client-facing Laravel applications (MVC, routing, middleware, Eloquent ORM)",
+        "Designed MySQL schemas and queries for relational data models",
       ],
     },
   ]
@@ -94,9 +104,13 @@ export function About() {
     },
   ]
 
-  const certifications = [
-    "Appreciation Letter from SYMITS for outstanding contributions",
-    "Laravel API Development Mastery - Udemy",
+  const certifications: { title: string; href?: string }[] = [
+    {
+      title: "Strategic Planning in the AI Age - Life Global, Dec 2026",
+      href: "https://www.life-global.org/certificate/e225131e-1544-48b2-9e2b-41c7bd49e422",
+    },
+    { title: "Appreciation Letter from SYMITS for outstanding contributions" },
+    { title: "Laravel API Development Mastery - Udemy" },
   ]
 
   return (
@@ -110,12 +124,19 @@ export function About() {
           <Badge variant="outline" className="mb-4">
             About Me
           </Badge>
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-balance">Professional Journey</h2>
-          <p className="text-lg text-muted-foreground max-w-3xl mx-auto text-balance leading-relaxed">
-            With over 5 years of experience in full-stack development, I specialize in creating robust, scalable
-            enterprise solutions using PHP and Laravel. My expertise spans from POS systems to complex integrations with
-            platforms like Microsoft Dynamics and Firebase.
-          </p>
+          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-balance">Engineering Experience</h2>
+          <div className="text-lg text-muted-foreground max-w-3xl mx-auto text-balance leading-relaxed space-y-4">
+            <p>
+              Senior Software Engineer with 4+ years of experience designing and scaling production-grade PHP & Laravel
+              systems for restaurants, retail and banking — from multi-branch POS platforms serving hundreds of daily
+              orders to secure portals used by HBL customers nationwide.
+            </p>
+            <p>
+              I focus on the problems that matter to the business: reliability, performance and clean architecture. I own
+              features end to end, from system design and API architecture to deployment and production support, and I
+              coordinate daily development work across the team.
+            </p>
+          </div>
         </div>
 
         <div className="space-y-6 mb-16">
@@ -189,11 +210,24 @@ export function About() {
               <h3 className="text-2xl font-bold">Certifications & Recognition</h3>
             </div>
             <div className="space-y-4">
-              {certifications.map((cert, index) => (
-                <Card key={index} className="p-6 hover:shadow-lg transition-shadow">
+              {certifications.map((cert) => (
+                <Card key={cert.title} className="p-6 hover:shadow-lg transition-shadow">
                   <div className="flex items-start gap-3">
                     <TrendingUp className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
-                    <p className="leading-relaxed">{cert}</p>
+                    <div className="min-w-0">
+                      <p className="leading-relaxed">{cert.title}</p>
+                      {cert.href && (
+                        <a
+                          href={cert.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="mt-2 inline-flex items-center gap-1 text-sm text-primary hover:underline"
+                        >
+                          View credential
+                          <ExternalLink className="w-3.5 h-3.5" />
+                        </a>
+                      )}
+                    </div>
                   </div>
                 </Card>
               ))}

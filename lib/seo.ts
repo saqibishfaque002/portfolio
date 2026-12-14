@@ -13,9 +13,9 @@ interface SEOProps {
 }
 
 const defaultSEO = {
-  title: "Saqib Ishfaque - Full Stack Developer | PHP & Laravel Expert",
+  title: "Saqib Ishfaque – Senior Laravel & PHP Engineer, Karachi",
   description:
-    "Professional portfolio of Saqib Ishfaque, a Full Stack Developer specializing in PHP, Laravel, POS Systems, Microsoft Dynamics, Firebase, and enterprise web applications.",
+    "Senior Software Engineer in Karachi with 4+ years building scalable PHP, Laravel & MySQL systems: POS, REST APIs and payment integrations. Open to remote roles.",
   image: "/og-image.png",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://saqib-ishfaque-portfolio.vercel.app/",
   type: "website" as const,

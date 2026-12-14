@@ -29,39 +29,39 @@ export function Skills() {
   const skillCategories = [
     {
       icon: Server,
-      title: "Backend Development",
-      skills: ["PHP", "Laravel", "MySQL", "API Development", "MVC Architecture", "REST APIs"],
+      title: "Backend Engineering",
+      skills: ["PHP", "Laravel", "REST APIs", "System Design", "API Security"],
       color: "text-blue-600 dark:text-blue-400",
     },
     {
-      icon: Layout,
-      title: "Frontend Development",
-      skills: ["HTML5", "CSS3", "JavaScript", "jQuery", "Bootstrap", "Responsive Design"],
-      color: "text-purple-600 dark:text-purple-400",
-    },
-    {
       icon: Database,
-      title: "Database & Storage",
-      skills: ["MySQL", "Database Optimization", "Indexing", "Oracle DB", "Data Migration"],
+      title: "Databases & Performance",
+      skills: ["MySQL", "Query Optimization", "Indexing", "Schema Design"],
       color: "text-green-600 dark:text-green-400",
     },
     {
       icon: Wrench,
-      title: "Tools & Integrations",
-      skills: ["Git", "QuickBooks", "Stripe", "XML", "POS Systems", "Loyalty Programs"],
+      title: "Payments & Finance Integrations",
+      skills: ["Payment Gateway Integration", "Card Payment Terminals", "Stripe", "QuickBooks", "Microsoft Dynamics"],
       color: "text-orange-600 dark:text-orange-400",
     },
     {
       icon: Zap,
-      title: "Enterprise Systems",
-      skills: ["Microsoft Dynamics", "Firebase", "Real-time Systems", "Offline Sync", "Ledger Management"],
+      title: "Real-time & Offline Systems",
+      skills: ["Firebase", "Real-time Systems", "Offline-First Sync", "JWT Authentication"],
       color: "text-red-600 dark:text-red-400",
     },
     {
       icon: Code2,
-      title: "Specialized Skills",
-      skills: ["Offline POS Systems", "Split Bill Systems", "Pre-Ordering", "Payment Integration", "Admin Panels"],
+      title: "Domain Expertise",
+      skills: ["POS Systems", "SaaS Platforms", "Kitchen Display Systems", "Inventory & Reporting", "Multi-branch Operations"],
       color: "text-teal-600 dark:text-teal-400",
+    },
+    {
+      icon: Layout,
+      title: "Frontend & Tooling",
+      skills: ["JavaScript", "jQuery", "Git", "Linux"],
+      color: "text-purple-600 dark:text-purple-400",
     },
   ]
 
@@ -76,10 +76,9 @@ export function Skills() {
           <Badge variant="outline" className="mb-4">
             Technical Skills
           </Badge>
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-balance">Technology Stack</h2>
+          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-balance">PHP, Laravel & MySQL Expertise</h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto text-balance leading-relaxed">
-            A comprehensive set of technologies and tools I use to build enterprise-grade applications and deliver
-            exceptional results.
+            The stack and domain expertise I use to design, build and scale production systems.
           </p>
         </div>
 

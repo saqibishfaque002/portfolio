@@ -51,7 +51,7 @@ export function Navigation() {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-8">
-            {["About", "Skills", "Projects", "Contact"].map((item) => (
+            {["About", "Skills", "Projects", "Services", "Contact"].map((item) => (
               <button
                 key={item}
                 onClick={() => scrollToSection(item.toLowerCase())}
@@ -81,7 +81,7 @@ export function Navigation() {
 
         {isMobileMenuOpen && (
           <div className="md:hidden mt-4 py-4 space-y-3 animate-fadeInUp border-t border-border">
-            {["About", "Skills", "Projects", "Contact"].map((item) => (
+            {["About", "Skills", "Projects", "Services", "Contact"].map((item) => (
               <button
                 key={item}
                 onClick={() => scrollToSection(item.toLowerCase())}
