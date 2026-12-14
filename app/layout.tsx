@@ -58,9 +58,10 @@ export const metadata: Metadata = {
     siteName: "Saqib Ishfaque Portfolio",
     images: [
       {
-        url: "/og-image.png",
+        url: "/saqib-ishfaque-senior-software-engineer-og.jpg",
         width: 1200,
         height: 630,
+        type: "image/jpeg",
         alt: "Saqib Ishfaque - Senior Software Engineer",
       },
     ],
@@ -71,7 +72,12 @@ export const metadata: Metadata = {
     description:
       "Senior Software Engineer in Karachi with 4+ years building scalable PHP, Laravel & MySQL systems: POS, REST APIs and payment integrations. Open to remote roles.",
     creator: "@saqibishfaque",
-    images: ["/og-image.png"],
+    images: [
+      {
+        url: "/saqib-ishfaque-senior-software-engineer-og.jpg",
+        alt: "Saqib Ishfaque - Senior Software Engineer",
+      },
+    ],
   },
   robots: {
     index: true,

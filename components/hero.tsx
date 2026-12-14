@@ -49,9 +49,11 @@ export function Hero() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="space-y-8">
               <div className="space-y-4">
-                <Badge variant="secondary" className="px-4 py-2 text-sm font-medium">
+                <Badge variant="secondary" className="px-4 py-2 text-sm font-medium whitespace-normal">
                   <MapPin className="w-3 h-3 mr-2 inline" />
-                  Karachi, Pakistan · Open to remote
+                  <span>
+                    Karachi, Pakistan (GMT+5) · <span className="whitespace-nowrap">Open to remote</span>
+                  </span>
                 </Badge>
 
                 <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-balance leading-[1.1] tracking-tight">

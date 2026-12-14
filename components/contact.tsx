@@ -88,7 +88,7 @@ export function Contact() {
     {
       icon: MapPin,
       label: "Location",
-      value: "Karachi, Pakistan (open to remote)",
+      value: "Karachi, Pakistan (GMT+5) · Open to remote",
       href: "https://maps.google.com/?q=Karachi+Pakistan",
     },
   ]
