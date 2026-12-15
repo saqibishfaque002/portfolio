@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: "%s | Saqib Ishfaque",
   },
   description:
-    "Senior Software Engineer in Karachi with 4+ years building scalable PHP, Laravel & MySQL systems: POS, REST APIs and payment integrations. Open to remote roles.",
+    "Senior Software Engineer in Karachi with 5+ years building scalable PHP, Laravel & MySQL systems: POS, REST APIs and payment integrations. Open to remote roles.",
   keywords: [
     "Senior Software Engineer",
     "PHP",
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     url: "/",
     title: "Saqib Ishfaque – Senior Laravel & PHP Engineer, Karachi",
     description:
-      "Senior Software Engineer in Karachi with 4+ years building scalable PHP, Laravel & MySQL systems: POS, REST APIs and payment integrations. Open to remote roles.",
+      "Senior Software Engineer in Karachi with 5+ years building scalable PHP, Laravel & MySQL systems: POS, REST APIs and payment integrations. Open to remote roles.",
     siteName: "Saqib Ishfaque Portfolio",
     images: [
       {
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Saqib Ishfaque – Senior Laravel & PHP Engineer, Karachi",
     description:
-      "Senior Software Engineer in Karachi with 4+ years building scalable PHP, Laravel & MySQL systems: POS, REST APIs and payment integrations. Open to remote roles.",
+      "Senior Software Engineer in Karachi with 5+ years building scalable PHP, Laravel & MySQL systems: POS, REST APIs and payment integrations. Open to remote roles.",
     creator: "@saqibishfaque",
     images: [
       {
@@ -126,7 +126,7 @@ export default function RootLayout({
       "Senior Software Engineer specializing in PHP, Laravel, MySQL, REST APIs, POS systems, SaaS platforms and payment integrations",
     worksFor: {
       "@type": "Organization",
-      name: "Indolj",
+      name: "Indolj Pvt. Ltd.",
       parentOrganization: { "@type": "Organization", name: "SYMITS" },
     },
     address: {
@@ -150,6 +150,17 @@ export default function RootLayout({
       "QuickBooks",
       "JavaScript",
       "Linux",
+      "AWS EC2",
+      "Docker",
+      "Grafana",
+      "Loki",
+      "Server Management",
+      "AI-Assisted Development",
+      "Redis",
+      "Nginx",
+      "CI/CD",
+      "PHPUnit",
+      "Microservices",
     ],
     hasCredential: {
       "@type": "EducationalOccupationalCredential",
@@ -159,7 +170,7 @@ export default function RootLayout({
       url: "https://www.life-global.org/certificate/e225131e-1544-48b2-9e2b-41c7bd49e422",
     },
     sameAs: [
-      "https://github.com/saqibishfaque",
+      "https://github.com/saqibishfaque002",
       "https://linkedin.com/in/saqibishfaque002",
       // Add other social profiles here
     ],

@@ -15,7 +15,7 @@ interface SEOProps {
 const defaultSEO = {
   title: "Saqib Ishfaque – Senior Laravel & PHP Engineer, Karachi",
   description:
-    "Senior Software Engineer in Karachi with 4+ years building scalable PHP, Laravel & MySQL systems: POS, REST APIs and payment integrations. Open to remote roles.",
+    "Senior Software Engineer in Karachi with 5+ years building scalable PHP, Laravel & MySQL systems: POS, REST APIs and payment integrations. Open to remote roles.",
   image: "/saqib-ishfaque-senior-software-engineer-og.jpg",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://saqib-ishfaque-portfolio.vercel.app/",
   type: "website" as const,

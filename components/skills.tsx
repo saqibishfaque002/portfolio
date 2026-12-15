@@ -3,7 +3,7 @@
 import { Card } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { useEffect, useRef, useState } from "react"
-import { Server, Layout, Wrench, Database, Zap, Code2 } from "lucide-react"
+import { Server, Cloud, Wrench, Database, Sparkles, FlaskConical, Layout, Store } from "lucide-react"
 
 export function Skills() {
   const [isVisible, setIsVisible] = useState(false)
@@ -29,39 +29,51 @@ export function Skills() {
   const skillCategories = [
     {
       icon: Server,
-      title: "Backend Engineering",
-      skills: ["PHP", "Laravel", "REST APIs", "System Design", "API Security"],
+      title: "Backend & Architecture",
+      skills: ["PHP", "Laravel", "REST APIs", "Microservices", "Queues & Jobs", "JWT", "MVC", "System Design"],
       color: "text-blue-600 dark:text-blue-400",
     },
     {
+      icon: Cloud,
+      title: "DevOps & Monitoring",
+      skills: ["Linux (Ubuntu)", "Docker", "Nginx", "AWS EC2", "VMs", "CI/CD (GitHub Actions)", "Grafana", "Loki"],
+      color: "text-purple-600 dark:text-purple-400",
+    },
+    {
+      icon: Sparkles,
+      title: "AI & Productivity",
+      skills: ["Claude Code", "ChatGPT", "GitHub Copilot", "Cursor", "Prompt Engineering", "AI Code Review"],
+      color: "text-red-600 dark:text-red-400",
+    },
+    {
       icon: Database,
-      title: "Databases & Performance",
-      skills: ["MySQL", "Query Optimization", "Indexing", "Schema Design"],
+      title: "Database & Caching",
+      skills: ["MySQL", "Query Optimisation", "Indexing", "Redis", "Oracle DB", "Firebase"],
       color: "text-green-600 dark:text-green-400",
     },
     {
       icon: Wrench,
-      title: "Payments & Finance Integrations",
-      skills: ["Payment Gateway Integration", "Card Payment Terminals", "Stripe", "QuickBooks", "Microsoft Dynamics"],
+      title: "Integrations",
+      skills: ["Payment Gateways", "Stripe", "Card Terminals", "Microsoft Dynamics", "QuickBooks", "XML/SOAP"],
       color: "text-orange-600 dark:text-orange-400",
     },
     {
-      icon: Zap,
-      title: "Real-time & Offline Systems",
-      skills: ["Firebase", "Real-time Systems", "Offline-First Sync", "JWT Authentication"],
-      color: "text-red-600 dark:text-red-400",
-    },
-    {
-      icon: Code2,
-      title: "Domain Expertise",
-      skills: ["POS Systems", "SaaS Platforms", "Kitchen Display Systems", "Inventory & Reporting", "Multi-branch Operations"],
-      color: "text-teal-600 dark:text-teal-400",
+      icon: FlaskConical,
+      title: "Testing & Tools",
+      skills: ["PHPUnit", "Git", "GitHub", "Postman", "Code Review", "Agile"],
+      color: "text-pink-600 dark:text-pink-400",
     },
     {
       icon: Layout,
-      title: "Frontend & Tooling",
-      skills: ["JavaScript", "jQuery", "Git", "Linux"],
-      color: "text-purple-600 dark:text-purple-400",
+      title: "Frontend",
+      skills: ["JavaScript", "jQuery", "React.js", "Vue.js", "Bootstrap", "CodeIgniter"],
+      color: "text-indigo-600 dark:text-indigo-400",
+    },
+    {
+      icon: Store,
+      title: "Domain",
+      skills: ["POS Systems", "SaaS", "ERP", "Inventory Management", "Offline Sync", "Legacy System Enhancement"],
+      color: "text-teal-600 dark:text-teal-400",
     },
   ]
 
@@ -82,7 +94,7 @@ export function Skills() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           {skillCategories.map((category, index) => (
             <Card
               key={category.title}

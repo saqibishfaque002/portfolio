@@ -30,87 +30,80 @@ export function About() {
     {
       icon: Briefcase,
       title: "Senior Software Engineer",
-      company: "Indolj (a SYMITS company)",
-      period: "Dec 2026 - Present",
+      company: "Indolj Pvt. Ltd.",
+      period: "Jul 2025 - Present",
       description:
-        "Own critical modules of a multi-branch restaurant POS SaaS end to end, from system design and API architecture to deployment and production support. Coordinate daily development work across the team.",
+        "Own end-to-end architecture, code reviews, PHPUnit testing and production reliability of a multi-branch restaurant POS and ERP SaaS. Lead daily planning and delivery for a 7-member development team.",
       achievements: [
-        "Integrated card payment terminals with the POS via REST APIs, with error handling, transaction logging and failure analysis to improve payment reliability",
-        "Delivered real-time modules: Kitchen Display System (KDS), digital menu ordering, online order management and table management",
-        "Designed sales and inventory reporting: sales analysis, branch comparison, category matrix, item tracking and counter closing",
-        "Engineered complex MySQL queries to reconcile sales against finished-goods inventory across branches, protecting data integrity",
-        "Resolved race conditions in order punching and delivered platform security updates",
-        "Coordinate daily development tasks for the team and own production support",
+        "Spearheaded card payment terminal (Keenu) integration via REST APIs, with transaction logging, error handling and failure analysis",
+        "Architected the reporting suite (sales analysis, branch comparison, category matrix, item tracking, counter closing) using Redis caching and Laravel queues",
+        "Engineered MySQL stock reconciliation between sales and finished-goods inventory across all branches",
+        "Eliminated race conditions in digital menu order punching and drove platform-wide security hardening",
+        "Manage Linux servers with Docker, Nginx, AWS EC2 and VMs, and ship releases through CI/CD pipelines on GitHub Actions",
+        "Implemented production monitoring with Grafana and Loki, using centralised logs to trace and resolve payment and order failures",
+        "Use AI coding agents (Claude Code, GitHub Copilot) for code generation, refactoring, debugging and log analysis",
       ],
     },
     {
       icon: Briefcase,
       title: "Software Engineer",
-      company: "Indolj (a SYMITS company)",
-      period: "Feb 2024 - Dec 2026",
+      company: "Indolj Pvt. Ltd.",
+      period: "Feb 2024 - Jul 2025",
       description:
-        "Delivered core modules of a multi-branch restaurant POS SaaS, integrating Microsoft Dynamics, QuickBooks and third-party ordering and loyalty platforms.",
+        "Delivered core modules of a multi-branch restaurant POS SaaS, from offline ordering and real-time kitchen operations to ERP and accounting integrations.",
       achievements: [
-        "Architected an offline-first POS with real-time cloud sync, keeping businesses operational without internet",
-        "Automated day-end ledger posting to Microsoft Dynamics, including credit and debit management",
-        "Integrated Firebase real-time architecture for instant order tracking",
-        "Secured multivendor order intake with JWT-based API authentication and automatic vendor identification",
-        "Integrated QuickBooks for real-time customer invoicing and merchant financial management",
-        "Designed and delivered a Queue/Table Management System for fine dining workflows",
-        "Designed an item-specific loyalty engine supporting promotional rules (e.g., buy 5 coffees, get 1 free)",
-        "Delivered Split Bill and Pre-Ordering systems with real-time notifications for customers and cashiers",
-        "Designed a Finance Ledger System covering purchases, stock adjustments, order processing and refunds",
+        "Engineered JWT-based API authentication enabling multiple third-party vendors to transmit orders securely with automatic vendor identification",
+        "Architected an Offline POS supporting order punching without internet connectivity and automatic sync on reconnection",
+        "Integrated Microsoft Dynamics for automated day-end ledger posting, managing debit and credit entries",
+        "Integrated QuickBooks with the POS to post sales invoices and journal entries automatically, configurable per transaction or as an end-of-day batch",
+        "Built a Kitchen Display System (KDS) streamlining real-time kitchen operations and order fulfilment",
+        "Deployed Firebase real-time order tracking, significantly reducing operational delays",
+        "Designed a Queue and Table Management System optimised for fine-dining restaurant workflows",
+        "Engineered a Split Bill system across multiple payment methods, adopted by 200+ merchants",
+        "Launched Pre-Ordering with instant notifications, plus Loyalty Points and Rider Delivery modules in the core POS",
+        "Architected a dynamic sales dashboard with charts, sales summaries, branch tables and food-costing formulas",
       ],
     },
     {
       icon: Briefcase,
-      title: "Senior Web Developer",
-      company: "Orio Technologies Pvt. Ltd.",
+      title: "Web Developer",
+      company: "Orio Technologies Pvt. Ltd., Karachi",
       period: "Jun 2021 - Feb 2024",
       description:
-        "Led architecture and development of Laravel applications, including real-time communication, middleware and banking-sector integrations.",
+        "Built Laravel applications for banking, insurance and e-learning clients, with secure portals, middleware and third-party API integrations.",
       achievements: [
-        "Improved application response times by 40% through MySQL query optimisation, indexing and schema improvements",
-        "Architected a Laravel middleware that pulls data from external servers, runs user verification and posts validated data to destination systems via REST APIs",
-        "Delivered a secure insurance policy portal for HBL (Habib Bank Limited) customers to view, approve or cancel policies",
-        "Designed REST APIs for third-party system integrations and data exchange",
-        "Delivered a real-time admin-to-manager messaging system using PHP, jQuery and MySQL",
-        "Established code review processes and mentored junior developers on Laravel best practices",
-      ],
-    },
-    {
-      icon: Briefcase,
-      title: "Web Developer Intern",
-      company: "Orio Technologies Pvt. Ltd.",
-      period: "Jan 2021 - May 2021",
-      description: "Five-month internship delivering production features in PHP and Laravel.",
-      achievements: [
-        "Delivered features for client-facing Laravel applications (MVC, routing, middleware, Eloquent ORM)",
-        "Designed MySQL schemas and queries for relational data models",
+        "Built a secure policy management portal for HBL (Habib Bank Limited) enabling customers to view, approve and cancel insurance policies",
+        "Architected a Laravel middleware bridge retrieving data from external servers, running user verification and posting validated data via REST APIs",
+        "Automated Oracle DB policy data retrieval and re-insurance processing for the JGI Re-Insurance admin panel",
+        "Optimised MySQL queries and applied strategic indexing, improving application performance by 40%",
+        "Designed and exposed RESTful APIs for third-party integrations and data exchange",
+        "Integrated the Stripe payment gateway into URS Learn (e-learning platform) with PCI-compliant practices",
+        "Created a real-time admin-to-manager communication module using PHP, jQuery and MySQL",
       ],
     },
   ]
 
   const education = [
     {
-      degree: "B.S Computer Science",
+      degree: "BS Computer Science (In Progress)",
       institution: "Virtual University of Pakistan",
-      period: "2019 - 2023",
+      period: "Mar 2024 - Present",
     },
     {
-      degree: "B.Com",
-      institution: "University of Sindh",
-      period: "Completed",
+      degree: "Bachelor of Commerce",
+      institution: "University of Sindh, Hyderabad",
+      period: "2019 - 2021",
     },
   ]
 
   const certifications: { title: string; href?: string }[] = [
     {
-      title: "Strategic Planning in the AI Age - Life Global, Dec 2026",
+      title: "Strategic Planning in the AI Age - HP Life Global, 2026",
       href: "https://www.life-global.org/certificate/e225131e-1544-48b2-9e2b-41c7bd49e422",
     },
-    { title: "Appreciation Letter from SYMITS for outstanding contributions" },
+    { title: "Appreciation Letter from Indolj management" },
     { title: "Laravel API Development Mastery - Udemy" },
+    { title: "PHP Laravel: Build Amazing Restaurant Management System - Udemy" },
   ]
 
   return (
@@ -127,14 +120,14 @@ export function About() {
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-balance">Engineering Experience</h2>
           <div className="text-lg text-muted-foreground max-w-3xl mx-auto text-balance leading-relaxed space-y-4">
             <p>
-              Senior Software Engineer with 4+ years of experience designing and scaling production-grade PHP & Laravel
-              systems for restaurants, retail and banking, from multi-branch POS platforms serving hundreds of daily
-              orders to secure portals used by HBL customers nationwide.
+              Senior Software Engineer with 5+ years architecting and scaling mission-critical PHP and Laravel
+              platforms across restaurant-tech SaaS and banking, from multi-branch POS ecosystems used by 200+ merchants
+              to a secure policy portal for HBL customers.
             </p>
             <p>
-              I focus on the problems that matter to the business: reliability, performance and clean architecture. I own
-              features end to end, from system design and API architecture to deployment and production support, and I
-              coordinate daily development work across the team.
+              I bring end-to-end ownership, from system design and API architecture to performance engineering, payment
+              gateway integrations and production reliability. I lead a 7-member development team and actively use
+              AI-assisted engineering.
             </p>
           </div>
         </div>

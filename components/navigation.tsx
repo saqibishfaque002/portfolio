@@ -27,8 +27,8 @@ export function Navigation() {
   const handleDownloadResume = () => {
     // Create a link element and trigger download
     const link = document.createElement("a")
-    link.href = "/SAQIB-ISHFAQUE.pdf" // You'll need to add your actual resume PDF to the public folder
-    link.download = "Saqib_Ishfaque_Resume.pdf"
+    link.href = "/saqib-ishfaque-senior-software-engineer-resume.pdf"
+    link.download = "Saqib_Ishfaque_Senior_Software_Engineer_Resume.pdf"
     document.body.appendChild(link)
     link.click()
     document.body.removeChild(link)

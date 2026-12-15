@@ -2,7 +2,7 @@
 
 import { Card, CardContent, CardDescription, CardHeader } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Database, Zap, DollarSign, ShoppingCart, ShieldCheck, Landmark, BarChart3 } from "lucide-react"
+import { Database, Zap, DollarSign, ShoppingCart, ShieldCheck, Landmark, BarChart3, FileText, Calculator } from "lucide-react"
 import { useEffect, useRef, useState } from "react"
 
 export function Projects() {
@@ -82,11 +82,12 @@ export function Projects() {
       slug: "split-bill-pre-ordering-loyalty",
       title: "Split Bill, Pre-Ordering & Loyalty Points",
       description:
-        "Designed guest-facing POS features for F&B businesses: bill splitting across multiple accounts, pre-ordering with instant notifications and item-specific loyalty rewards.",
+        "Engineered a Split Bill system across multiple payment methods, adopted by 200+ merchants, alongside Pre-Ordering, Loyalty Points and Rider Delivery modules in the core POS.",
       features: [
-        "Multi-account bill splitting",
-        "Pre-orders with customer & cashier alerts",
-        "Item-specific loyalty rules (e.g., buy 5, get 1 free)",
+        "Split Bill across multiple payment methods",
+        "Adopted by 200+ merchants",
+        "Pre-orders with instant notifications",
+        "Loyalty Points & Rider Delivery modules",
       ],
       tags: ["Laravel", "POS", "Payments", "F&B"],
       color: "from-yellow-500 to-orange-500",
@@ -96,15 +97,35 @@ export function Projects() {
       slug: "inventory-stock-reconciliation",
       title: "Multi-branch Inventory & Stock Reconciliation",
       description:
-        "Engineered sales and inventory reporting that reconciles sales against finished-goods stock across branches with complex MySQL queries.",
+        "Architected the reporting suite and MySQL stock reconciliation between sales and finished-goods inventory across all branches, using Redis caching and Laravel queues.",
       features: [
         "Stock reconciliation across branches",
         "Sales analysis & branch comparison",
-        "Category matrix & item tracking",
-        "Counter closing reports",
+        "Category matrix, item tracking & counter closing",
+        "Redis caching & Laravel queues",
       ],
-      tags: ["MySQL", "Laravel", "Reporting", "Inventory"],
+      tags: ["MySQL", "Redis", "Laravel Queues", "Reporting"],
       color: "from-cyan-500 to-blue-500",
+    },
+    {
+      icon: Calculator,
+      slug: "finance-ledger-system",
+      title: "Finance Ledger System",
+      description:
+        "Unified ledger for purchases, stock adjustments, refunds and order punching, feeding day-end accounting.",
+      features: ["Purchases & stock adjustments", "Refunds & order punching", "Day-end accounting feed"],
+      tags: ["Laravel", "MySQL", "Accounting", "ERP"],
+      color: "from-emerald-500 to-green-600",
+    },
+    {
+      icon: FileText,
+      slug: "jgi-reinsurance-admin-panel",
+      title: "JGI Re-Insurance Admin Panel",
+      description:
+        "Oracle DB integrated portal automating policy retrieval, re-insurance processing and reporting.",
+      features: ["Oracle DB integration", "Automated policy retrieval", "Re-insurance processing & reporting"],
+      tags: ["Laravel", "Oracle DB", "Insurance", "Automation"],
+      color: "from-red-500 to-pink-500",
     },
   ]
 

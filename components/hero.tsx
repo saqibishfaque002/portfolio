@@ -6,10 +6,10 @@ import { ArrowRight, Download, Linkedin, Mail, MapPin, Phone } from "lucide-reac
 import { useEffect, useState } from "react"
 
 const keyAchievements = [
-  "Promoted to Senior Software Engineer at Indolj for owning critical modules across a multi-branch restaurant POS SaaS",
-  "Improved application response times by 40% through MySQL query optimisation, indexing and schema improvements",
-  "Architected an offline-first POS with real-time cloud sync, keeping businesses operational even without internet",
-  "Led card payment terminal integration with end-to-end transaction logging and failure analysis to improve payment reliability",
+  "Promoted to Senior Software Engineer at Indolj and recognised with an Appreciation Letter by management",
+  "Drove a 40% performance improvement through MySQL query optimisation and indexing",
+  "Engineered a Split Bill system adopted by 200+ merchants across multiple branches",
+  "Lead daily planning and delivery for a 7-member development team",
 ]
 
 export function Hero() {
@@ -28,8 +28,8 @@ export function Hero() {
 
   const handleDownloadResume = () => {
     const link = document.createElement("a")
-    link.href = "/SAQIB-ISHFAQUE.pdf"
-    link.download = "Saqib_Ishfaque_Resume.pdf"
+    link.href = "/saqib-ishfaque-senior-software-engineer-resume.pdf"
+    link.download = "Saqib_Ishfaque_Senior_Software_Engineer_Resume.pdf"
     document.body.appendChild(link)
     link.click()
     document.body.removeChild(link)
@@ -113,20 +113,20 @@ export function Hero() {
             <div className="space-y-6">
               <div className="grid grid-cols-2 gap-6">
                 <div className="bg-card border border-border rounded-lg p-6 hover:shadow-lg transition-shadow">
-                  <div className="text-4xl font-bold text-primary mb-2">4+</div>
+                  <div className="text-4xl font-bold text-primary mb-2">5+</div>
                   <div className="text-sm text-muted-foreground">Years Experience</div>
                 </div>
                 <div className="bg-card border border-border rounded-lg p-6 hover:shadow-lg transition-shadow">
-                  <div className="text-4xl font-bold text-primary mb-2">20+</div>
-                  <div className="text-sm text-muted-foreground">Projects Completed</div>
+                  <div className="text-4xl font-bold text-primary mb-2">200+</div>
+                  <div className="text-sm text-muted-foreground">Merchants Served</div>
                 </div>
                 <div className="bg-card border border-border rounded-lg p-6 hover:shadow-lg transition-shadow">
-                  <div className="text-4xl font-bold text-primary mb-2">10+</div>
-                  <div className="text-sm text-muted-foreground">Technologies</div>
+                  <div className="text-4xl font-bold text-primary mb-2">7</div>
+                  <div className="text-sm text-muted-foreground">Team Members Led</div>
                 </div>
                 <div className="bg-card border border-border rounded-lg p-6 hover:shadow-lg transition-shadow">
                   <div className="text-4xl font-bold text-primary mb-2">40%</div>
-                  <div className="text-sm text-muted-foreground">Faster Response Times</div>
+                  <div className="text-sm text-muted-foreground">Performance Improvement</div>
                 </div>
               </div>
 
